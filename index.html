@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Pet&Style</title>
+</head>
+<body>
+    <header class="bg-blue-500 h-80 flex flex-row justify-center items-center">
+        <div class="flex items-center space-x-4">
+            <img src="img/img-logo.png" class="h-50 w-auto">
+            <div class="text-center">
+                <h1 class="p-10 text-4xl font-bold text-white">Pet&Style</h1>
+                <a class="p-0 text-white">O seu pet shop</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="bg-gray-100">
+        <!--Banner-->
+        <div class="relative w-full h-100">
+            <img src="img/img-hero.jpg" alt="Pet banner" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/40"></div>
+            <div class="relative z-10 flex flex-col items-center justify-center h-full text-center text-white">
+                <h2 class="text-5xl font-bold mb-2">Cuidando do seu pet com amor</h2>
+                <p class="text-xl">Os melhores produtos e serviços para o seu amigo</p>
+            </div>
+        </div>
+        <!--Seção Produtos com cards-->
+        <div id="produtos" class="py-16">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <h2 class="text-4xl font-bold mb-12 text-gray-800">Nossos Produtos e Serviços</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+                    <!--Cards-->
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                        <img src="img/card-toy.jpg" alt="Brinquedos para pets" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-800">Brinquedos</h3>
+                        <p class="text-gray-600">Uma linha divertida de brinquedos para cães e gatos, garantindo horas de diversão.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                        <img src="img/card-tosa.jpg" alt="Brinquedos para pets" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-800">Banho & Tosa</h3>
+                        <p class="text-gray-600">Cuidamos da aparência e bem-estar do seu pet com carinho e produtos de qualidade.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                        <img src="img/card-racao.avif" alt="Brinquedos para pets" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-800">Rações Premium</h3>
+                        <p class="text-gray-600">Alimentos balanceados e nutritivos para todas as idades e raças.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                        <img src="img/card-remedio.jpg" alt="Brinquedos para pets" class="w-full h-48 object-cover" />
+                        <div class="p-6">
+                        <h3 class="text-2xl font-semibold mb-2 text-gray-800">Medicamentos Veterinários</h3>
+                        <p class="text-gray-600">Ampla variedade de medicamentos veterinários para atender o seu pet.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!--Seção Depoimentos-->
+        <div id="depoimentos" class="mx-auto max-w-7xl py-16">
+            <h2 class="text-4xl font-bold mb-12 text-gray-800 text-center">Depoimentos</h2>
+            <!--Depoimentos-->
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform mx-16 mb-4 p-6 text-center">
+                <p class="text-gray-600 italic">"Adoro levar meu cachorro ao Pet&Style! Sempre que saímos de lá, ele está feliz, cheiroso e com o pelo impecável. O atendimento é super carinhoso e profissional. Recomendo de olhos fechados!"</p>
+                <h3 class="text-lg font-semibold mb-2 text-gray-800">- Fernanda M.</h3>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform mx-16 mb-4 p-6 text-center">
+                <p class="text-gray-600 italic">"O Pet&Style é sensacional! Meu gato sempre sai tranquilo e bem cuidado. Os produtos da loja são de ótima qualidade, e o pessoal é extremamente atencioso. Não troco por nenhum outro petshop!"</p>
+                <h3 class="text-lg font-semibold mb-2 text-gray-800">– Carlos T.</h3>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg overflow-hidden transition-transform mx-16 mb-4 p-6 text-center">
+                <p class="text-gray-600 italic">"Levar meu cão ao Pet&Style é sempre uma experiência incrível. A equipe trata os pets como se fossem da família, e o ambiente é limpo e acolhedor. Sem dúvida, o melhor petshop da região!"</p>
+                <h3 class="text-lg font-semibold mb-2 text-gray-800">- Mariana S.</h3>
+            </div>
+        </div>
+        <!--Seção Contato-->
+        <div id="contato" class="mx-auto max-w-7xl py-16">
+            <div class="max-w-3xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-center mb-8">Contato</h2>
+                    <form class="bg-white p-8 rounded-lg shadow-md space-y-6">
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Nome</label>
+                        <input type="text" id="name" name="name" placeholder="Seu nome" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+
+                        <label for="email" class="block text-sm font-medium text-gray-600 mb-2">Email</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 focus:outline-none" required>
+
+                        <label for="message" class="block text-sm font-medium text-gray-600 mb-2">Mensagem</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Escreva sua mensagem..." class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-blue-500 focus:outline-none" required></textarea>
+
+                        <div class="text-center">
+                            <button type="submit" class="bg-blue-500 text-white font-semibold px-6 py-3 rounded-md hover:bg-blue-700 transition-colors">Enviar Mensagem</button>
+                        </div>
+                    </form>
+            </div>
+        </div>
+    </main>
+</body>
+
+</html>
